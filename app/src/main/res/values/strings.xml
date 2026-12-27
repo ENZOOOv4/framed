@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Framed</string>
+    <string name="cd_shutter_button">Take photo</string>
+    <string name="cd_flip_camera">Switch camera</string>
+    <string name="cd_open_library">Open library</string>
+    <string name="cd_import_photo">Import photo from gallery</string>
+    <string name="cd_flash_toggle">Toggle flash</string>
+    <string name="cd_grid_toggle">Toggle composition grid</string>
+    <string name="cd_pro_controls">Toggle manual controls</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_export_photo">Export photo to gallery</string>
+    <string name="cd_share_photo">Share photo</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_delete_photo">Delete photo</string>
+    <string name="cd_reset_edits">Reset edits</string>
+    <string name="label_auto_frame">Auto Frame</string>
+    <string name="label_draw_frame">Frame</string>
+    <string name="label_poses">Poses</string>
+    <string name="label_library">Library</string>
+    <string name="label_editor_title">Develop</string>
+    <string name="empty_library_title">Your contact sheet is quiet</string>
+    <string name="empty_library_subtitle">Capture a frame or import a photo to begin developing.</string>
+</resources>

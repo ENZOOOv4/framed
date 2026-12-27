@@ -1,0 +1,6 @@
+{
+  "name": "Framed",
+  "description": "A minimal aesthetic camera and film lab with AI Auto Frame composition guidance, live pose guides, pro manual controls, analog film looks, and signature Specs borders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
